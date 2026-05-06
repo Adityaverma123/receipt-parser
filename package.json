@@ -1,0 +1,14 @@
+{
+  "name": "receipt-parser",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run build --prefix shared && concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix shared && npm run build --prefix server && npm run build --prefix client",
+    "typecheck": "npm run typecheck --prefix shared && npm run typecheck --prefix server && npm run typecheck --prefix client",
+    "install:all": "npm install && npm install --prefix shared && npm install --prefix server && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
