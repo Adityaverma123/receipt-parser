@@ -23,8 +23,6 @@ PORT=3001
 
 ## Screenshots
 
-Add screenshots here after capturing the app.
-
 ![Upload screen](screenshots/upload.png)
 
 ![Review screen](screenshots/review.png)
